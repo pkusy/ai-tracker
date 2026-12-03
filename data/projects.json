@@ -3,8 +3,8 @@
     "full_name": "langchain-ai/langchain",
     "name": "langchain",
     "description": "The agent engineering platform.",
-    "stars": 150303,
-    "forks": 25221,
+    "stars": 150358,
+    "forks": 25229,
     "language": "Python",
     "topics": [
       "ai",
@@ -28,41 +28,41 @@
       "langgraph",
       "typescript"
     ],
-    "last_updated": "2026-12-02T18:35:48+00:00",
+    "last_updated": "2026-12-03T22:51:28+00:00",
     "created_at": "2022-10-17T02:58:36+00:00",
     "html_url": "https://github.com/langchain-ai/langchain",
     "license": "MIT License",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "f52d748abe5d74780004cdbf5824a79be329e8c5",
-        "message": "feat(core): expose prompt-cache policies in model profiles (#42204)",
+        "sha": "392c1c847ccb7692653cc605d025059aacbe93b1",
+        "message": "test(langchain,langchain-classic): expect `anthropic_auth_token` in model dumps (#42251)",
         "author": "ccurme",
-        "date": "2026-12-01T18:50:21+00:00"
+        "date": "2026-12-03T21:43:23+00:00"
       },
       {
-        "sha": "0c2136f9c2d44719323381d272688c9a68b894b3",
-        "message": "chore(model-profiles): refresh model profile data (#42203)",
-        "author": "langchain-oss-model-profiles[bot]",
-        "date": "2026-12-01T17:53:31+00:00"
+        "sha": "99c75e9076b10ac49e9df5182f9656ed143feb63",
+        "message": "feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)",
+        "author": "Larry-Osakwe",
+        "date": "2026-12-03T19:07:47+00:00"
       },
       {
-        "sha": "93159b2cd09100fa4882294e5f46f6684e68661f",
-        "message": "chore(deps): bump the minor-and-patch group with 4 updates (#42196)",
-        "author": "dependabot[bot]",
-        "date": "2026-12-01T17:29:20+00:00"
+        "sha": "f5f987f681596dd543275cf8a085c187b9a9d6a2",
+        "message": "ci: switch Google integration tests to workload identity federation (#42237)",
+        "author": "Mukil Loganathan",
+        "date": "2026-12-03T17:32:33+00:00"
       },
       {
-        "sha": "4f4c19eed1ed3a489beb51693708d14a1ca06fd8",
-        "message": "chore(deps): bump CodSpeedHQ/action from a50965600eafa04edcd6717761f55b77e52aafbd to b1f28b5eccf7cb5bfe6a2a89cb3053eb67f1150c (#42197)",
-        "author": "dependabot[bot]",
-        "date": "2026-12-01T17:29:08+00:00"
+        "sha": "096b14abaebbab3975b2adaf0d31cbf8ba49e994",
+        "message": "chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)",
+        "author": "ccurme",
+        "date": "2026-12-03T16:58:40+00:00"
       },
       {
-        "sha": "9b80b5ad212c52aad8048b52ab68ad518c8065f9",
-        "message": "chore(deps): bump astral-sh/setup-uv from 0ca8f610542aa7f4acaf39e65cf4eb3c35091883 to 8d293aae84cfe34ff8371dcea170a3c80e239e35 (#42198)",
-        "author": "dependabot[bot]",
-        "date": "2026-12-01T17:28:57+00:00"
+        "sha": "96c7134cd05f99211e05ec5e436fc101c9c1a0e6",
+        "message": "release(openai): 1.8.6 (#42244)",
+        "author": "ccurme",
+        "date": "2026-12-03T16:51:19+00:00"
       }
     ],
     "contributors": [
@@ -78,12 +78,12 @@
       },
       {
         "login": "ccurme",
-        "contributions": 1217,
+        "contributions": 1223,
         "avatar_url": "https://avatars.githubusercontent.com/u/26529506?v=4"
       },
       {
         "login": "mdrxy",
-        "contributions": 1019,
+        "contributions": 1021,
         "avatar_url": "https://avatars.githubusercontent.com/u/61371264?v=4"
       },
       {
@@ -92,7 +92,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/3205522?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:12:51.515238",
+    "fetched_at": "2026-12-03T22:51:39.247890",
     "history": [
       {
         "date": "2026-02-25",
@@ -1498,6 +1498,11 @@
         "date": "2026-12-02",
         "stars": 150235,
         "forks": 25217
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 150303,
+        "forks": 25221
       }
     ]
   },
@@ -1505,8 +1510,8 @@
     "full_name": "langchain-ai/langgraph",
     "name": "langgraph",
     "description": "Build resilient agents.",
-    "stars": 45727,
-    "forks": 7921,
+    "stars": 45783,
+    "forks": 7934,
     "language": "Python",
     "topics": [
       "agents",
@@ -1528,41 +1533,41 @@
       "python",
       "rag"
     ],
-    "last_updated": "2026-12-02T18:43:35+00:00",
+    "last_updated": "2026-12-03T22:46:25+00:00",
     "created_at": "2023-08-09T18:33:12+00:00",
     "html_url": "https://github.com/langchain-ai/langgraph",
     "license": "MIT License",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "733613272e5e99a3459c3c7685c91f7ee20e86ad",
-        "message": "feat(langgraph): derive id-less input message ids from the run id (#9991)",
-        "author": "Sera",
-        "date": "2026-12-02T15:42:42+00:00"
+        "sha": "8f3d009ae01c640eba5c39c9b52ba1b89069ecdd",
+        "message": "chore(deps): bump the minor-and-patch group in libs/langgraph with 9 updates (#9989)",
+        "author": "dependabot[bot]",
+        "date": "2026-12-03T09:28:30+00:00"
       },
       {
-        "sha": "a43e9586aea6886f0e447510c919e5befdc2f1eb",
-        "message": "chore(checkpoint): drop Python 3.10 support (#9983)",
-        "author": "ccurme",
-        "date": "2026-12-01T23:58:46+00:00"
+        "sha": "14555ec42a34020b6ab64cd67a4f3d7022fbf7bd",
+        "message": "chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9958)",
+        "author": "dependabot[bot]",
+        "date": "2026-12-03T09:00:54+00:00"
       },
       {
-        "sha": "3e0547878d90556f9fa0d0f12e979f33bd4da18b",
-        "message": "chore(checkpoint): drop Python 3.10 support in checkpoint-conformance (#9982)",
-        "author": "ccurme",
-        "date": "2026-12-01T23:58:45+00:00"
+        "sha": "ed12195265e10ec7c7adb7f44234120bc9a09db0",
+        "message": "chore(deps): bump the minor-and-patch group in /libs/cli/js-examples with 9 updates (#9957)",
+        "author": "dependabot[bot]",
+        "date": "2026-12-03T08:34:37+00:00"
       },
       {
-        "sha": "c69d3343738d86ce591718bec285c95c6b39a408",
-        "message": "chore(checkpoint-sqlite): drop Python 3.10 support (#9981)",
-        "author": "ccurme",
-        "date": "2026-12-01T23:58:45+00:00"
+        "sha": "f11d012933befceb346122a1e9528b727f3d54fd",
+        "message": "chore(deps): bump the minor-and-patch group with 4 updates (#9952)",
+        "author": "dependabot[bot]",
+        "date": "2026-12-03T08:34:10+00:00"
       },
       {
-        "sha": "01378244965c2106722478659d8e346b796f272b",
-        "message": "chore(checkpoint-postgres): drop Python 3.10 support (#9980)",
-        "author": "ccurme",
-        "date": "2026-12-01T23:58:45+00:00"
+        "sha": "2d750ac3aee1075436a826d5eaeb60848d3430e1",
+        "message": "chore(deps-dev): bump types-requests from 2.33.0.20261006 to 2.33.0.20261030 in /libs/langgraph (#9963)",
+        "author": "dependabot[bot]",
+        "date": "2026-12-03T08:33:39+00:00"
       }
     ],
     "contributors": [
@@ -1588,11 +1593,11 @@
       },
       {
         "login": "dependabot[bot]",
-        "contributions": 427,
+        "contributions": 434,
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:12:55.996717",
+    "fetched_at": "2026-12-03T22:51:42.520876",
     "history": [
       {
         "date": "2026-02-25",
@@ -2998,6 +3003,11 @@
         "date": "2026-12-02",
         "stars": 45658,
         "forks": 7911
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 45727,
+        "forks": 7921
       }
     ]
   },
@@ -3005,7 +3015,7 @@
     "full_name": "huggingface/transformers",
     "name": "transformers",
     "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-    "stars": 169538,
+    "stars": 169586,
     "forks": 35381,
     "language": "Python",
     "topics": [
@@ -3029,47 +3039,47 @@
       "qwen",
       "vlm"
     ],
-    "last_updated": "2026-12-02T18:35:20+00:00",
+    "last_updated": "2026-12-03T22:19:37+00:00",
     "created_at": "2018-10-29T13:56:00+00:00",
     "html_url": "https://github.com/huggingface/transformers",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "b60dcca5235f72bb8609802a79d4637287f009b4",
-        "message": "[docs] Fix undefined names in the task guide code blocks (#51582)",
+        "sha": "5b1ef7b865c9eae9060927d22c7efe05e58e577c",
+        "message": "Left-pad prompts in the SmolVLM mixed-batch example (#51686)",
+        "author": "Yuchuan He",
+        "date": "2026-12-03T20:34:02+00:00"
+      },
+      {
+        "sha": "8eb40ba062868e539690853e33e0d4c0f22a19a7",
+        "message": "Add WeatherNext 2 weather forecasting model (#47874)",
+        "author": "Kashif Rasul",
+        "date": "2026-12-03T19:28:16+00:00"
+      },
+      {
+        "sha": "386593fb8c0ba7dc8a6a8057fb478be6cdfcf3ec",
+        "message": "Add molmo3 (#51689)",
+        "author": "guarin",
+        "date": "2026-12-03T19:04:06+00:00"
+      },
+      {
+        "sha": "dab8c6c8b156ba65ec42a8f31ec7e64ff31d9a39",
+        "message": "Fix export after the indexer refactor (#51687)",
+        "author": "Ilyas Moutawwakil",
+        "date": "2026-12-03T18:24:21+00:00"
+      },
+      {
+        "sha": "698a671643151f2e20ce55a6bc757f58d5993f02",
+        "message": "[docs] Fix the code blocks in the video classification guide (#51534)",
         "author": "Alexander R",
-        "date": "2026-12-02T18:41:13+00:00"
-      },
-      {
-        "sha": "f59525f7826c13db125b7cb3a8dd58a78aaefa4a",
-        "message": "[`kernels`] fix sonicmoe revision/version (#51647)",
-        "author": "Anton Vlasjuk",
-        "date": "2026-12-02T17:47:59+00:00"
-      },
-      {
-        "sha": "be00f81ff8314de0a17a52402d42b7667e3e04da",
-        "message": "[generate] Defer the stop check on CUDA for compiled generation (−15% latency) (#51485)",
-        "author": "Tarek Ziade",
-        "date": "2026-12-02T17:25:14+00:00"
-      },
-      {
-        "sha": "d1ef0a3fc039c818ed3528843bb03ecb111e042f",
-        "message": "[`Kernels`] Adjust kernels compat (#51621)",
-        "author": "Anton Vlasjuk",
-        "date": "2026-12-02T17:14:10+00:00"
-      },
-      {
-        "sha": "a348be4d23dd62cb235ae2e7b02268a89fa7a0d3",
-        "message": "Honor tokenizer-configured control-token sanitization in chat templates (#51599)",
-        "author": "Younggyo Seo",
-        "date": "2026-12-02T16:59:41+00:00"
+        "date": "2026-12-03T18:23:39+00:00"
       }
     ],
     "contributors": [
       {
         "login": "ydshieh",
-        "contributions": 1671,
+        "contributions": 1672,
         "avatar_url": "https://avatars.githubusercontent.com/u/2521628?v=4"
       },
       {
@@ -3093,7 +3103,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/23423619?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:00.337526",
+    "fetched_at": "2026-12-03T22:51:45.867124",
     "history": [
       {
         "date": "2026-02-25",
@@ -4499,6 +4509,11 @@
         "date": "2026-12-02",
         "stars": 169469,
         "forks": 35359
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 169538,
+        "forks": 35381
       }
     ]
   },
@@ -4506,8 +4521,8 @@
     "full_name": "vllm-project/vllm",
     "name": "vllm",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "stars": 98046,
-    "forks": 25624,
+    "stars": 98139,
+    "forks": 25692,
     "language": "Python",
     "topics": [
       "gpt",
@@ -4531,41 +4546,41 @@
       "openai",
       "qwen3"
     ],
-    "last_updated": "2026-12-02T19:05:46+00:00",
+    "last_updated": "2026-12-03T22:50:57+00:00",
     "created_at": "2023-02-09T11:23:20+00:00",
     "html_url": "https://github.com/vllm-project/vllm",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "05a3fd73f9665bbe66f6ae109f06460866591c5a",
-        "message": "[Bugfix] Fix top_k_per_row_decode row ends for (B, 1) seq_lens under MTP (#71343)",
-        "author": "stefankoncarevic",
-        "date": "2026-12-02T19:05:13+00:00"
+        "sha": "3c5c1dcc9ee9f09e5ca1cda07c715c8d315244f7",
+        "message": "[Governance] Add Fangzhou-Ai as committer for AMD GPU / ROCm (#71683)",
+        "author": "Fangzhou Ai",
+        "date": "2026-12-03T22:44:18+00:00"
       },
       {
-        "sha": "13b5165c1ae9dd9e285c318d6d6ded062fed7050",
-        "message": "[Bugfix][Spec Decode] Preserve target-only tokens with narrower draft vocabularies (#61152)",
-        "author": "Maithili Joshi",
-        "date": "2026-12-02T18:28:12+00:00"
+        "sha": "8d23ff10df2347e1bee7aa75fb00a8a018cefae4",
+        "message": "[ROCm][Misc] Keep the indexer gather despecialization to the per-chunk sizes (#71149)",
+        "author": "Andreas Karatzas",
+        "date": "2026-12-03T21:43:32+00:00"
       },
       {
-        "sha": "71c75dbd8f1034f5dc99b105195f828dc820ec3f",
-        "message": "[ROCm] Use aiter.paged_mqa_logits for the sparse indexer decode logits (#60042)",
-        "author": "Sriram Kumar",
-        "date": "2026-12-02T18:05:26+00:00"
+        "sha": "1bb0da2fcfb298d2050fc6f1a103a6b8da0182cd",
+        "message": "[Build] Declare CUDA kernel sources with per-compiler arch lists (#71625)",
+        "author": "Lucas Wilkinson",
+        "date": "2026-12-03T21:36:21+00:00"
       },
       {
-        "sha": "991a027aeb5d0c29daf6dffc5b33425599d1460c",
-        "message": "[Transformers backend] Infer the attention layer of modules without `layer_idx` (#71323)",
-        "author": "Harry Mellor",
-        "date": "2026-12-02T17:29:29+00:00"
+        "sha": "2314587f49e4142ad057caf2ecb371b5ed959437",
+        "message": "[Core] PP microbatch cap: count waiting requests' computed tokens (#70906)",
+        "author": "Nick Hill",
+        "date": "2026-12-03T21:03:39+00:00"
       },
       {
-        "sha": "05cf66df290f8d6f895638e825f4b32cde44f69a",
-        "message": "[ROCm][Spec Decode] Add get_top_tokens to the GLM-5.2 / DeepSeek-V3.2 AMD MTP drafter (#67704)",
-        "author": "Pham Binh",
-        "date": "2026-12-02T17:02:41+00:00"
+        "sha": "c178823d8b390fcce01b67ae5080bace05c5450c",
+        "message": "[ROCm][MoE] Support routed-experts capture on monolithic MXFP4 experts (#70889)",
+        "author": "Rohan Potdar",
+        "date": "2026-12-03T21:01:08+00:00"
       }
     ],
     "contributors": [
@@ -4580,22 +4595,22 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/46394894?v=4"
       },
       {
+        "login": "hmellor",
+        "contributions": 686,
+        "avatar_url": "https://avatars.githubusercontent.com/u/19981378?v=4"
+      },
+      {
         "login": "mgoin",
         "contributions": 685,
         "avatar_url": "https://avatars.githubusercontent.com/u/3195154?v=4"
       },
       {
-        "login": "hmellor",
-        "contributions": 682,
-        "avatar_url": "https://avatars.githubusercontent.com/u/19981378?v=4"
-      },
-      {
         "login": "njhill",
-        "contributions": 563,
+        "contributions": 564,
         "avatar_url": "https://avatars.githubusercontent.com/u/16958488?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:04.440524",
+    "fetched_at": "2026-12-03T22:51:49.663005",
     "history": [
       {
         "date": "2026-02-25",
@@ -6001,6 +6016,11 @@
         "date": "2026-12-02",
         "stars": 97957,
         "forks": 25551
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 98046,
+        "forks": 25624
       }
     ]
   },
@@ -6008,8 +6028,8 @@
     "full_name": "ollama/ollama",
     "name": "ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "stars": 188872,
-    "forks": 19340,
+    "stars": 189016,
+    "forks": 19371,
     "language": "Go",
     "topics": [
       "llama",
@@ -6027,41 +6047,41 @@
       "minimax",
       "muse"
     ],
-    "last_updated": "2026-12-02T19:00:21+00:00",
+    "last_updated": "2026-12-03T22:51:24+00:00",
     "created_at": "2023-06-26T19:39:32+00:00",
     "html_url": "https://github.com/ollama/ollama",
     "license": "MIT License",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "04d2019c84ff3ddda11b73cfc6c5690afed666ec",
-        "message": "Merge pull request #20063 from ollama/docs/cloud-messages-api-key",
-        "author": "milennalim",
-        "date": "2026-12-02T18:30:29+00:00"
-      },
-      {
-        "sha": "bc746630c76cc468760d31176852662f0f0404af",
-        "message": "Merge pull request #20077 from ollama/fix/runtime-response-ids",
-        "author": "milennalim",
-        "date": "2026-12-02T17:59:37+00:00"
-      },
-      {
-        "sha": "abd187bdc55a9e6ebaf96fa0c6e142efd21a769d",
-        "message": "MLX: version bump (#20088)",
+        "sha": "6d9b5e76be094a2c85afe29a4da29bed4cc2b20b",
+        "message": "int: log thinking on failure (#20133)",
         "author": "Daniel Hiltgen",
-        "date": "2026-12-02T02:51:56+00:00"
+        "date": "2026-12-03T20:59:40+00:00"
       },
       {
-        "sha": "9970d8132c37db62c6c44eaee6b9c90143ef98f8",
-        "message": "llama.cpp: version bump b12910 (#20086)",
+        "sha": "641fe1b18fbf6187c1ad88c72637747ed91c0c01",
+        "message": "server: add molmo3 grounding support (#20131)",
+        "author": "Patrick Devine",
+        "date": "2026-12-03T19:31:14+00:00"
+      },
+      {
+        "sha": "ce94980ea8e4f9ef1928c65ee832efa05c5fb5b8",
+        "message": "launch: pass fixed local context to Claude Code (#17058)",
+        "author": "Eva H",
+        "date": "2026-12-03T17:59:25+00:00"
+      },
+      {
+        "sha": "b5f0eb268c7f159757c50490fee2b94403f509c0",
+        "message": "Add molmo3 model to MLX (#20126)",
+        "author": "Patrick Devine",
+        "date": "2026-12-03T16:46:00+00:00"
+      },
+      {
+        "sha": "83931ae4ee5d076569667582edf7fc2d53491623",
+        "message": "ux: show multiple licenses (#20106)",
         "author": "Daniel Hiltgen",
-        "date": "2026-12-02T02:00:20+00:00"
-      },
-      {
-        "sha": "834f7f2ef15711f234c85408b821123d8e2c717e",
-        "message": "Merge pull request #20049 from ollama/gemma4-repair-unclosed-object-in-array",
-        "author": "milennalim",
-        "date": "2026-12-01T22:43:11+00:00"
+        "date": "2026-12-03T05:22:29+00:00"
       }
     ],
     "contributors": [
@@ -6072,12 +6092,12 @@
       },
       {
         "login": "dhiltgen",
-        "contributions": 1085,
+        "contributions": 1087,
         "avatar_url": "https://avatars.githubusercontent.com/u/4033016?v=4"
       },
       {
         "login": "jmorganca",
-        "contributions": 932,
+        "contributions": 933,
         "avatar_url": "https://avatars.githubusercontent.com/u/251292?v=4"
       },
       {
@@ -6091,7 +6111,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/6468499?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:08.655058",
+    "fetched_at": "2026-12-03T22:51:52.932402",
     "history": [
       {
         "date": "2026-02-25",
@@ -7497,6 +7517,11 @@
         "date": "2026-12-02",
         "stars": 188719,
         "forks": 19317
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 188872,
+        "forks": 19340
       }
     ]
   },
@@ -7504,11 +7529,11 @@
     "full_name": "meta-llama/llama",
     "name": "llama",
     "description": "Inference code for Llama models",
-    "stars": 59643,
-    "forks": 9763,
+    "stars": 59647,
+    "forks": 9764,
     "language": "Python",
     "topics": [],
-    "last_updated": "2026-12-02T18:16:35+00:00",
+    "last_updated": "2026-12-03T21:39:35+00:00",
     "created_at": "2023-02-14T09:29:12+00:00",
     "html_url": "https://github.com/meta-llama/llama",
     "license": "Other",
@@ -7572,7 +7597,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/5676233?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:12.719687",
+    "fetched_at": "2026-12-03T22:51:56.304802",
     "history": [
       {
         "date": "2026-02-25",
@@ -8978,6 +9003,11 @@
         "date": "2026-12-02",
         "stars": 59646,
         "forks": 9761
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 59643,
+        "forks": 9763
       }
     ]
   },
@@ -9057,7 +9087,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/4078691?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:17.948432",
+    "fetched_at": "2026-12-03T22:52:00.298496",
     "history": [
       {
         "date": "2026-02-25",
@@ -10463,6 +10493,11 @@
         "date": "2026-12-02",
         "stars": 10819,
         "forks": 1063
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 10821,
+        "forks": 1064
       }
     ]
   },
@@ -10470,51 +10505,51 @@
     "full_name": "anthropics/claude-code",
     "name": "claude-code",
     "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-    "stars": 157887,
-    "forks": 25144,
+    "stars": 158010,
+    "forks": 25165,
     "language": "TypeScript",
     "topics": [],
-    "last_updated": "2026-12-02T19:06:12+00:00",
+    "last_updated": "2026-12-03T22:32:23+00:00",
     "created_at": "2025-02-22T17:41:21+00:00",
     "html_url": "https://github.com/anthropics/claude-code",
     "license": null,
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "7624b610fa6e1595aca73b238f2080b1cc18c343",
+        "sha": "031b99127653fc5d0d5b1922c0c960af7d6a401c",
         "message": "chore: Update mods/",
         "author": "GitHub Actions (publish-mods)",
-        "date": "2026-12-02T19:07:30+00:00"
+        "date": "2026-12-03T22:29:38+00:00"
       },
       {
-        "sha": "d42c200a1230ec2ab76b07e58582685918fdde8a",
+        "sha": "b4a9b2329255fd47b453ef89cae5ac868869ba99",
         "message": "chore: Update mods/",
         "author": "GitHub Actions (publish-mods)",
-        "date": "2026-12-02T18:45:06+00:00"
+        "date": "2026-12-03T21:14:15+00:00"
       },
       {
-        "sha": "8b7a684b2558bedb28a4bf537e56ce3ab5a54c4a",
-        "message": "chore: Update mods/",
-        "author": "GitHub Actions (publish-mods)",
-        "date": "2026-12-02T17:35:45+00:00"
+        "sha": "d0f20d0b76d8bf6deb20e466812da7cc7190ab27",
+        "message": "chore: Update CHANGELOG.md and feed.xml",
+        "author": "GitHub Actions",
+        "date": "2026-12-03T20:15:51+00:00"
       },
       {
-        "sha": "cd0d917542f2e5047352fc0bd7a1a488605d039a",
+        "sha": "849153ff2bcbb688142c5a78815f05a7cfbe4ea0",
         "message": "chore: Update mods/",
         "author": "GitHub Actions (publish-mods)",
-        "date": "2026-12-02T01:06:08+00:00"
+        "date": "2026-12-03T19:55:28+00:00"
       },
       {
-        "sha": "f31d55866e586995895e76da84a1c9bb450a14f9",
+        "sha": "ca1f73d610fbbe20ed4f8daea60423f2f219367e",
         "message": "chore: Update mods/",
         "author": "GitHub Actions (publish-mods)",
-        "date": "2026-12-02T00:38:23+00:00"
+        "date": "2026-12-03T19:48:10+00:00"
       }
     ],
     "contributors": [
       {
         "login": "actions-user",
-        "contributions": 743,
+        "contributions": 758,
         "avatar_url": "https://avatars.githubusercontent.com/u/65916846?v=4"
       },
       {
@@ -10538,7 +10573,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/178951676?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:21.956480",
+    "fetched_at": "2026-12-03T22:52:03.523601",
     "history": [
       {
         "date": "2026-02-25",
@@ -11944,6 +11979,11 @@
         "date": "2026-12-02",
         "stars": 157719,
         "forks": 25132
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 157887,
+        "forks": 25144
       }
     ]
   },
@@ -11951,8 +11991,8 @@
     "full_name": "Comfy-Org/ComfyUI",
     "name": "ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "stars": 149642,
-    "forks": 17902,
+    "stars": 149816,
+    "forks": 17926,
     "language": "Python",
     "topics": [
       "stable-diffusion",
@@ -11962,52 +12002,52 @@
       "comfy",
       "comfyui"
     ],
-    "last_updated": "2026-12-02T19:10:13+00:00",
+    "last_updated": "2026-12-03T22:51:09+00:00",
     "created_at": "2023-01-17T03:15:56+00:00",
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "license": "GNU General Public License v3.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "82994d9cb928d3d88cbf1c0e02d87a715aca6398",
-        "message": "[Partner Nodes] feat: move Pruna and Runway nodes to Comfy Router (#18091)",
+        "sha": "c3439e0ef5de74cdf632fd8df03c05a1526cc1c0",
+        "message": "[Partner Nodes] feat(BFL): add FLUX 3.1 Image node (#18145)",
         "author": "Oleksandr Piskun",
-        "date": "2026-12-02T15:16:08+00:00"
+        "date": "2026-12-03T21:03:58+00:00"
       },
       {
-        "sha": "501d2bcd01b3fb0ac1720fdf9b9d0a943a97b316",
-        "message": "Rename Bake Texture From Views output to image (#18113)",
-        "author": "Alexis Rolland",
-        "date": "2026-12-02T10:05:00+00:00"
+        "sha": "8211077f111dec73ff98be20e77e88b928072f1b",
+        "message": "[Partner Nodes] feat(LTX): add Video Compositing node (#18141)",
+        "author": "Oleksandr Piskun",
+        "date": "2026-12-03T18:04:28+00:00"
       },
       {
-        "sha": "89f6f3d5e3c60deb13d82573bd1aeb85908f12e7",
-        "message": "Smaller Portable (#18111)",
+        "sha": "573db031e5145cb51b563b777c96b279a20641d5",
+        "message": "[Partner Nodes] feat(FishAudio): add S3 Pro and Transcribe 2 Pro models (#18131)",
+        "author": "Oleksandr Piskun",
+        "date": "2026-12-03T17:46:17+00:00"
+      },
+      {
+        "sha": "9e7bef501473f86a55fa6a2a6b8eb651e0f1ceac",
+        "message": "Fix potential regression with previous commit. (#18137)",
         "author": "comfyanonymous",
-        "date": "2026-12-02T04:55:14+00:00"
+        "date": "2026-12-03T05:14:16+00:00"
       },
       {
-        "sha": "eada43db0813c5bf022a4fa2a81996438ebed3f7",
-        "message": "Bump comfyui-frontend-package to 1.60.3 (#18080)",
-        "author": "Comfy Org PR Bot",
-        "date": "2026-12-02T03:07:01+00:00"
-      },
-      {
-        "sha": "4648fda4ce598eda4f827acbf4febcc8519aa0ac",
-        "message": "chore: bump comfyui-workflow-templates to 0.11.124 (#18105)",
-        "author": "Daxiong (Lin)",
-        "date": "2026-12-01T23:57:29+00:00"
+        "sha": "84cae57637451eb1f5001605fb502ea823167b80",
+        "message": "Dynamic VRAM KV caches part II - Chat with qwen LLM (#17360)",
+        "author": "rattus",
+        "date": "2026-12-03T03:47:44+00:00"
       }
     ],
     "contributors": [
       {
         "login": "comfyanonymous",
-        "contributions": 3461,
+        "contributions": 3462,
         "avatar_url": "https://avatars.githubusercontent.com/u/121283862?v=4"
       },
       {
         "login": "bigcat88",
-        "contributions": 535,
+        "contributions": 538,
         "avatar_url": "https://avatars.githubusercontent.com/u/13381981?v=4"
       },
       {
@@ -12022,11 +12062,11 @@
       },
       {
         "login": "rattus128",
-        "contributions": 183,
+        "contributions": 184,
         "avatar_url": "https://avatars.githubusercontent.com/u/46076784?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:28.761181",
+    "fetched_at": "2026-12-03T22:52:08.769831",
     "history": [
       {
         "date": "2026-02-25",
@@ -13432,6 +13472,11 @@
         "date": "2026-12-02",
         "stars": 149458,
         "forks": 17857
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 149642,
+        "forks": 17902
       }
     ]
   },
@@ -13439,8 +13484,8 @@
     "full_name": "AUTOMATIC1111/stable-diffusion-webui",
     "name": "stable-diffusion-webui",
     "description": "Stable Diffusion web UI",
-    "stars": 165419,
-    "forks": 30975,
+    "stars": 165422,
+    "forks": 30977,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -13460,7 +13505,7 @@
       "web",
       "unstable"
     ],
-    "last_updated": "2026-12-02T18:46:47+00:00",
+    "last_updated": "2026-12-03T22:38:11+00:00",
     "created_at": "2022-08-22T14:05:26+00:00",
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "license": "GNU Affero General Public License v3.0",
@@ -13524,7 +13569,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/122327233?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:32.743867",
+    "fetched_at": "2026-12-03T22:52:11.873952",
     "history": [
       {
         "date": "2026-02-25",
@@ -14930,6 +14975,11 @@
         "date": "2026-12-02",
         "stars": 165413,
         "forks": 30978
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 165419,
+        "forks": 30975
       }
     ]
   },
@@ -14937,8 +14987,8 @@
     "full_name": "OpenHands/OpenHands",
     "name": "OpenHands",
     "description": "🙌 OpenHands: AI-Driven Development",
-    "stars": 94758,
-    "forks": 12721,
+    "stars": 94830,
+    "forks": 12727,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -14951,47 +15001,47 @@
       "gpt",
       "openai"
     ],
-    "last_updated": "2026-12-02T19:06:46+00:00",
+    "last_updated": "2026-12-03T22:51:54+00:00",
     "created_at": "2024-03-13T03:33:31+00:00",
     "html_url": "https://github.com/OpenHands/OpenHands",
     "license": "MIT License",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "4d683329cd52e2e1c260292815e6b7689ebc1e3e",
-        "message": "chore: bump agent-server to 1.66.0, automation to 1.38.0, extensions to 0.45.0 (#20239)",
-        "author": "openhands-release-bot[bot]",
-        "date": "2026-12-02T16:21:10+00:00"
+        "sha": "2c4f474509b1d9c7ce89f3420dcd33bbf3269396",
+        "message": "fix(settings): stop combobox chevron from covering clear button (#20133)",
+        "author": "Alaettin Sakcali",
+        "date": "2026-12-03T18:16:43+00:00"
       },
       {
-        "sha": "9fb6e3a28fa3ce88ef80207a6b316dd1a57fc41f",
-        "message": "feat(chat): show whether a starting conversation gets a warm or a new sandbox (OHE-4261) (#20222)",
-        "author": "Hiep",
-        "date": "2026-12-02T15:47:21+00:00"
-      },
-      {
-        "sha": "2b2e57ec8ce5d1196e5c355fd136f19e7e09a9a3",
-        "message": "chore(deps): bump the react-router group across 1 directory with 4 updates (#20214)",
+        "sha": "9e276ba4301f114d1a057e230d0c7005d85f139d",
+        "message": "chore(deps-dev): bump @types/node from 26.6.7 to 26.6.11 in the types group across 1 directory (#20254)",
         "author": "dependabot[bot]",
-        "date": "2026-12-02T14:19:59+00:00"
+        "date": "2026-12-03T14:19:55+00:00"
       },
       {
-        "sha": "9bfdb5393574acd52da5a0c462fe12298baca5f2",
-        "message": "chore(deps-dev): bump @types/react from 19.3.0 to 19.3.2 in the react group across 1 directory (#20213)",
-        "author": "dependabot[bot]",
-        "date": "2026-12-02T14:19:52+00:00"
+        "sha": "1506b63832b1c04ae2e5205300abaa4012956eca",
+        "message": "feat(automations): select multiple events with searchable provider labels (#19462)",
+        "author": "Alona",
+        "date": "2026-12-03T13:58:38+00:00"
       },
       {
-        "sha": "76708acdf8c82cb78c7311b11ee727dee92e4ac2",
-        "message": "chore(deps-dev): bump @types/node from 26.6.6 to 26.6.7 in the types group (#20215)",
+        "sha": "764860695481c53046816b19888059847773f49b",
+        "message": "docs(verify-openhands): map maintenance 2026-12-02 (#20226)",
+        "author": "Engel Nyst",
+        "date": "2026-12-03T13:37:02+00:00"
+      },
+      {
+        "sha": "40d511af151a9413308c2c2eaa784fba530f42a1",
+        "message": "chore(deps): bump posthog-js from 1.454.4 to 1.455.2 (#20256)",
         "author": "dependabot[bot]",
-        "date": "2026-12-02T12:02:07+00:00"
+        "date": "2026-12-03T12:02:09+00:00"
       }
     ],
     "contributors": [
       {
         "login": "dependabot[bot]",
-        "contributions": 1224,
+        "contributions": 1231,
         "avatar_url": "https://avatars.githubusercontent.com/in/29110?v=4"
       },
       {
@@ -15001,7 +15051,7 @@
       },
       {
         "login": "enyst",
-        "contributions": 673,
+        "contributions": 674,
         "avatar_url": "https://avatars.githubusercontent.com/u/6080905?v=4"
       },
       {
@@ -15015,7 +15065,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/38853559?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:37.929570",
+    "fetched_at": "2026-12-03T22:52:15.854948",
     "history": [
       {
         "date": "2026-02-25",
@@ -16421,6 +16471,11 @@
         "date": "2026-12-02",
         "stars": 94678,
         "forks": 12714
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 94758,
+        "forks": 12721
       }
     ]
   },
@@ -16428,8 +16483,8 @@
     "full_name": "run-llama/llama_index",
     "name": "llama_index",
     "description": "LlamaIndex is the document processing platform for AI",
-    "stars": 53110,
-    "forks": 8704,
+    "stars": 53127,
+    "forks": 8715,
     "language": "Python",
     "topics": [
       "agents",
@@ -16443,41 +16498,41 @@
       "vector-database",
       "multi-agents"
     ],
-    "last_updated": "2026-12-02T18:30:33+00:00",
+    "last_updated": "2026-12-03T21:32:40+00:00",
     "created_at": "2022-11-02T04:24:54+00:00",
     "html_url": "https://github.com/run-llama/llama_index",
     "license": "MIT License",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "83b6df80be5d63e671278bdfdf51a4fb4a9cd937",
-        "message": "chore: retire llama-index-llms-gaudi and llama-index-embeddings-gaudi (#24666)",
+        "sha": "abf5e30743f8c2c46fce69c9a935091e10423fb9",
+        "message": "chore(deps): drop the Python 3.10 Pillow 12 fork from 50 storage/vector-store dev locks (#24678)",
         "author": "Kevin Meyer",
-        "date": "2026-12-02T19:06:19+00:00"
+        "date": "2026-12-02T21:17:00+00:00"
       },
       {
-        "sha": "0d438c04506967802b23005ac9883b4ed44038f9",
-        "message": "chore(deps): lock file maintenance (#24669)",
-        "author": "llama-renovate[bot]",
-        "date": "2026-12-02T19:05:54+00:00"
+        "sha": "11a1889d9b8ea16edc3e951bbbabbc78612ea2b1",
+        "message": "test(couchbase): import SDK types from public modules (#24657)",
+        "author": "Kevin Meyer",
+        "date": "2026-12-02T20:08:57+00:00"
       },
       {
-        "sha": "bc7a2f0cf57f9a923b5f01701ca8ca82ee119b55",
-        "message": "chore: retire llama-index-postprocessor-aimon-rerank (#24668)",
+        "sha": "7f001324414d12b3baaed82e5e6cfaa729088b7e",
+        "message": "fix(weaviate): request an HNSW vector index in the default schema (#24656)",
         "author": "Kevin Meyer",
-        "date": "2026-12-02T19:05:47+00:00"
+        "date": "2026-12-02T20:08:44+00:00"
       },
       {
-        "sha": "a5b79997b3689caf138fe955bb87759f9524b551",
-        "message": "fix(readers-pdf-marker): port to marker-pdf 2.x (clears critical Pillow CVEs) (#24660)",
+        "sha": "fcdd9772aef73ece12dac9d1e73d76122407d961",
+        "message": "fix(lancedb): quote ids as SQL string literals in delete/get_nodes (#24655)",
         "author": "Kevin Meyer",
-        "date": "2026-12-02T18:59:54+00:00"
+        "date": "2026-12-02T20:08:18+00:00"
       },
       {
-        "sha": "b92da4141312783ebc3a22a518141f9acc8661df",
-        "message": "fix(tools-signnow): move to signnow-mcp-server 3.x to clear critical fastmcp CVE (#24659)",
+        "sha": "85c90481999e95530b41622c021ba19d4d099ef7",
+        "message": "fix(tools-playwright): make test_extract_text robust to live-site drift (#24654)",
         "author": "Kevin Meyer",
-        "date": "2026-12-02T18:58:13+00:00"
+        "date": "2026-12-02T20:08:01+00:00"
       }
     ],
     "contributors": [
@@ -16507,7 +16562,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/92402603?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:43.301435",
+    "fetched_at": "2026-12-03T22:52:20.255326",
     "history": [
       {
         "date": "2026-02-25",
@@ -17913,6 +17968,11 @@
         "date": "2026-12-02",
         "stars": 53094,
         "forks": 8686
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 53110,
+        "forks": 8704
       }
     ]
   },
@@ -17920,8 +17980,8 @@
     "full_name": "milvus-io/milvus",
     "name": "milvus",
     "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
-    "stars": 46792,
-    "forks": 4354,
+    "stars": 46802,
+    "forks": 4356,
     "language": "Go",
     "topics": [
       "anns",
@@ -17943,47 +18003,47 @@
       "diskann",
       "rag"
     ],
-    "last_updated": "2026-12-02T18:19:00+00:00",
+    "last_updated": "2026-12-03T20:46:17+00:00",
     "created_at": "2019-09-16T06:43:43+00:00",
     "html_url": "https://github.com/milvus-io/milvus",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "5e556e5fd5c92774c3a46e8dea62d0c0b0a19910",
-        "message": "enhance: optimize sealed expression result caching (#55709)",
-        "author": "zhagnlu",
-        "date": "2026-12-02T14:56:10+00:00"
+        "sha": "daa4c18b1e5a805c160bbbdcd79afd8eeb7f2d85",
+        "message": "fix: restrict analyzer and file resource reads (#55971)",
+        "author": "aoiasd",
+        "date": "2026-12-03T12:44:11+00:00"
       },
       {
-        "sha": "178b6ec4b5edf3bb478180d2e24efb3cd1fa2dba",
-        "message": "fix: preserve authorized import progress after collection drop (#56218)",
-        "author": "cai.zhang",
-        "date": "2026-12-02T12:22:10+00:00"
+        "sha": "27ffee7baae575f3dc96584973ef1c82247962ca",
+        "message": "fix: check response status in ListPrivilegeGroups (#56236)",
+        "author": "DI CHEN",
+        "date": "2026-12-03T09:16:10+00:00"
       },
       {
-        "sha": "64a73eec0863b2090936f47619c2e56cc880fe77",
-        "message": "enhance: retire physical JSON flat indexing (#55134)",
-        "author": "Buqian Zheng",
-        "date": "2026-12-02T10:26:10+00:00"
+        "sha": "3649c3818dbcc6078464bcd1b3d8e755dc7b391f",
+        "message": "fix: preserve tie identity in SearchIterator v2 continuation (#55860)",
+        "author": "Yuanzhan Gao",
+        "date": "2026-12-03T09:10:10+00:00"
       },
       {
-        "sha": "32db2fc7699bc0ffb3fa87c796757663eb40b5b9",
-        "message": "enhance: prefetch JSON stats and defer waits to each predicate (#55627)",
+        "sha": "c1dad4379c6dfc55b58c760b0e8d9151268d9db0",
+        "message": "fix: Retry deleting snapshot cleanup after storage errors (#56251)",
+        "author": "wei liu",
+        "date": "2026-12-03T08:48:10+00:00"
+      },
+      {
+        "sha": "5d5140c745ccb0bb086d48a1f15623d458af4bb6",
+        "message": "enhance: load QueryView sealed Bloom filters on demand (#56086)",
         "author": "Bingyi Sun",
-        "date": "2026-12-02T09:52:09+00:00"
-      },
-      {
-        "sha": "73fca82eae43110d560a54518ea60189b06663c7",
-        "message": "fix: preserve actual index encryption state for load estimates (#56011)",
-        "author": "sparknack",
-        "date": "2026-12-02T09:38:10+00:00"
+        "date": "2026-12-03T07:08:12+00:00"
       }
     ],
     "contributors": [
       {
         "login": "congqixia",
-        "contributions": 1818,
+        "contributions": 1819,
         "avatar_url": "https://avatars.githubusercontent.com/u/84113973?v=4"
       },
       {
@@ -18007,7 +18067,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/46207236?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:47.784984",
+    "fetched_at": "2026-12-03T22:52:23.645097",
     "history": [
       {
         "date": "2026-02-25",
@@ -19413,6 +19473,11 @@
         "date": "2026-12-02",
         "stars": 46777,
         "forks": 4351
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 46792,
+        "forks": 4354
       }
     ]
   },
@@ -19420,8 +19485,8 @@
     "full_name": "chroma-core/chroma",
     "name": "chroma",
     "description": "Search infrastructure for AI",
-    "stars": 29819,
-    "forks": 2643,
+    "stars": 29830,
+    "forks": 2646,
     "language": "Rust",
     "topics": [
       "database",
@@ -19431,7 +19496,7 @@
       "agents",
       "ai-agents"
     ],
-    "last_updated": "2026-12-02T18:59:15+00:00",
+    "last_updated": "2026-12-03T21:24:02+00:00",
     "created_at": "2022-10-05T17:58:44+00:00",
     "html_url": "https://github.com/chroma-core/chroma",
     "license": "Apache License 2.0",
@@ -19495,7 +19560,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/60079945?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:52.004415",
+    "fetched_at": "2026-12-03T22:52:26.889216",
     "history": [
       {
         "date": "2026-02-25",
@@ -20901,6 +20966,11 @@
         "date": "2026-12-02",
         "stars": 29812,
         "forks": 2636
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 29819,
+        "forks": 2643
       }
     ]
   },
@@ -20908,11 +20978,11 @@
     "full_name": "mlabonne/llm-course",
     "name": "llm-course",
     "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
-    "stars": 85405,
-    "forks": 9924,
+    "stars": 85451,
+    "forks": 9936,
     "language": null,
     "topics": [],
-    "last_updated": "2026-12-02T18:16:37+00:00",
+    "last_updated": "2026-12-03T22:08:38+00:00",
     "created_at": "2023-06-17T22:16:25+00:00",
     "html_url": "https://github.com/mlabonne/llm-course",
     "license": "Apache License 2.0",
@@ -20966,7 +21036,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/199155426?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:13:55.760503",
+    "fetched_at": "2026-12-03T22:52:29.933673",
     "history": [
       {
         "date": "2026-02-25",
@@ -22372,6 +22442,11 @@
         "date": "2026-12-02",
         "stars": 85373,
         "forks": 9919
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 85405,
+        "forks": 9924
       }
     ]
   },
@@ -22379,8 +22454,8 @@
     "full_name": "pytorch/pytorch",
     "name": "pytorch",
     "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-    "stars": 105916,
-    "forks": 30664,
+    "stars": 105940,
+    "forks": 30681,
     "language": "Python",
     "topics": [
       "neural-network",
@@ -22392,47 +22467,47 @@
       "python",
       "machine-learning"
     ],
-    "last_updated": "2026-12-02T18:48:27+00:00",
+    "last_updated": "2026-12-03T22:33:17+00:00",
     "created_at": "2016-08-13T05:26:41+00:00",
     "html_url": "https://github.com/pytorch/pytorch",
     "license": "Other",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "5ca66c8c75c0dcc40c33e65b2dbcf86855109ccf",
-        "message": "Revert \"[6/6][inductor][XPU] Enable batch_linear_lhs by default on XPU (#201535)\"",
-        "author": "PyTorch MergeBot",
-        "date": "2026-12-02T19:11:07+00:00"
+        "sha": "e09a3e4b75a0edfc8931f22d697ce83a2d30b64d",
+        "message": "Clarify CUDA stream pool documentation (#207215)",
+        "author": "Allan Lin",
+        "date": "2026-12-03T22:46:02+00:00"
       },
       {
-        "sha": "ced9f4fe140d0e3dbf312d175527ebc9e2b95696",
-        "message": "[transport] NIXL: accept the current accelerator's tensors, not only CUDA (#204313)",
-        "author": "Guoqiong Song",
-        "date": "2026-12-02T19:01:00+00:00"
+        "sha": "49bb083c768f0ac1774f64c7efbd0cb1144a00f3",
+        "message": "[ROCm] Add a regression test for packed BF16 inline constants (#204494)",
+        "author": "Glen Cao",
+        "date": "2026-12-03T22:07:43+00:00"
       },
       {
-        "sha": "5008bc2eaf106f787e9ad15704b84d6ccd73f801",
-        "message": "Revert \"Use torch.finfo(dtype).eps as F.normalize's default eps (#204410)\"",
-        "author": "PyTorch MergeBot",
-        "date": "2026-12-02T18:50:11+00:00"
+        "sha": "12d4b749ee58470d4b1277721259d85f74c6a092",
+        "message": "[CD] Declare the same CUDA dependencies in Linux and Windows wheels (#207787)",
+        "author": "Andrey Talman",
+        "date": "2026-12-03T21:42:50+00:00"
       },
       {
-        "sha": "208369c40808536befa9248717199a5468a88721",
-        "message": "[kineto] Add libkineto_register to register the profiler without starting it (#207198) (#207198)",
-        "author": "Darshan Sanghani",
-        "date": "2026-12-02T18:34:32+00:00"
+        "sha": "c801aee77b2b1e0ad8073c9026eabe738da436b2",
+        "message": "[Transport] Add batched reads and writes to the transport API (#205093)",
+        "author": "thisisatharva-rh",
+        "date": "2026-12-03T04:02:53+00:00"
       },
       {
-        "sha": "c5c2310799c4317ff79b4f0a6b854b0b16f20206",
-        "message": "[ROCm] Coordinate MI200 and MI300 scheduled workflows (#202315)",
-        "author": "ethanwee1",
-        "date": "2026-12-02T18:31:56+00:00"
+        "sha": "7c21d04ad43c7a07b25ebb38e90a3f8aaa72ea4b",
+        "message": "[DTensor] Fix replicated tensor mutation in LocalTensorMode (#207569)",
+        "author": "Ivan Kobzarev",
+        "date": "2026-12-03T20:58:25+00:00"
       }
     ],
     "contributors": [
       {
         "login": "pytorchmergebot",
-        "contributions": 5898,
+        "contributions": 5900,
         "avatar_url": "https://avatars.githubusercontent.com/u/97764156?v=4"
       },
       {
@@ -22442,7 +22517,7 @@
       },
       {
         "login": "malfet",
-        "contributions": 3471,
+        "contributions": 3474,
         "avatar_url": "https://avatars.githubusercontent.com/u/2453524?v=4"
       },
       {
@@ -22456,7 +22531,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/17618148?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:14:02.739465",
+    "fetched_at": "2026-12-03T22:52:35.067018",
     "history": [
       {
         "date": "2026-02-25",
@@ -23862,6 +23937,11 @@
         "date": "2026-12-02",
         "stars": 105841,
         "forks": 30650
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 105916,
+        "forks": 30664
       }
     ]
   },
@@ -23869,8 +23949,8 @@
     "full_name": "tensorflow/tensorflow",
     "name": "tensorflow",
     "description": "An Open Source Machine Learning Framework for Everyone",
-    "stars": 201980,
-    "forks": 77313,
+    "stars": 201658,
+    "forks": 77311,
     "language": "C++",
     "topics": [
       "tensorflow",
@@ -23882,47 +23962,47 @@
       "ml",
       "distributed"
     ],
-    "last_updated": "2026-12-02T18:59:53+00:00",
+    "last_updated": "2026-12-03T22:36:58+00:00",
     "created_at": "2015-11-07T01:19:20+00:00",
     "html_url": "https://github.com/tensorflow/tensorflow",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "f2bc6d25d5ad19dcef65b24f56f796c11422d89e",
-        "message": "Preserve called computation in HloInstruction::CreateFromProto for async-update and async-done",
-        "author": "A. Unique TensorFlower",
-        "date": "2026-12-02T19:03:27+00:00"
+        "sha": "44115f22e9c9f12c6af9f6653a5e51ae32cddbe5",
+        "message": "[XLA][HLO Value Tracking] Propagate OriginalValue in TupleUtil.",
+        "author": "Jian Cai",
+        "date": "2026-12-03T22:38:48+00:00"
       },
       {
-        "sha": "e1f0302ed6fdfe7e0676c1b7874e4cb420495994",
-        "message": "Reject oversized tasks before evicting in priority-aware batch scheduler.",
-        "author": "A. Unique TensorFlower",
-        "date": "2026-12-02T18:50:37+00:00"
+        "sha": "e3d67528864253d7cb5dde51430da555e52cc5f0",
+        "message": "[XLA:SPMD] Bind PartitionedHlo operands by value in conflict free handlers",
+        "author": "Sam Ginzburg",
+        "date": "2026-12-03T21:47:21+00:00"
       },
       {
-        "sha": "83a033ad8efb0e765a4cc50a0c7fc0425cc7a037",
-        "message": "[XLA:GPU] Allow unaligned concatenate operands in the Triton support check",
-        "author": "Mohammed Anany",
-        "date": "2026-12-02T18:29:09+00:00"
+        "sha": "8c10a013ba8471dca9ea34150fbc4af01e7eb694",
+        "message": "[XLA:GPU] Move BF16 dot demotion to a post-CSE pass.",
+        "author": "Ibrahim Umit Akgun",
+        "date": "2026-12-03T21:36:44+00:00"
       },
       {
-        "sha": "add705a8bf61176406ebe7d6060debdefd0fd564",
-        "message": "[XLA:GPU] Share RngGetAndUpdateState counter via persistent BufferAllocation",
-        "author": "David Majnemer",
-        "date": "2026-12-02T18:28:01+00:00"
+        "sha": "cb0fee7415e58595b573403574ae10a482980460",
+        "message": "Merge pull request #130951 from tejaswin432:merge-release-md-2.22.0",
+        "author": "TensorFlower Gardener",
+        "date": "2026-12-03T21:04:01+00:00"
       },
       {
-        "sha": "1b9ccef5c7d4a8496e6f30ffb24572565cfc00aa",
-        "message": "Automated Code Change",
-        "author": "Hana Joo",
-        "date": "2026-12-02T18:17:07+00:00"
+        "sha": "27f896b5455f17ad5a24b3109865e5c4d92c53c8",
+        "message": "Remove dead code from XLA:CPU service and codegen",
+        "author": "Alexander Belyaev",
+        "date": "2026-12-03T20:51:07+00:00"
       }
     ],
     "contributors": [
       {
         "login": "tensorflower-gardener",
-        "contributions": 60662,
+        "contributions": 60679,
         "avatar_url": "https://avatars.githubusercontent.com/u/17151892?v=4"
       },
       {
@@ -23932,12 +24012,12 @@
       },
       {
         "login": "akuegel",
-        "contributions": 2013,
+        "contributions": 2016,
         "avatar_url": "https://avatars.githubusercontent.com/u/14309772?v=4"
       },
       {
         "login": "hawkinsp",
-        "contributions": 1702,
+        "contributions": 1705,
         "avatar_url": "https://avatars.githubusercontent.com/u/348932?v=4"
       },
       {
@@ -23946,7 +24026,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/323199?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:14:06.874500",
+    "fetched_at": "2026-12-03T22:52:40.878119",
     "history": [
       {
         "date": "2026-02-25",
@@ -25352,6 +25432,11 @@
         "date": "2026-12-02",
         "stars": 201909,
         "forks": 77309
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 201980,
+        "forks": 77313
       }
     ]
   },
@@ -25359,8 +25444,8 @@
     "full_name": "keras-team/keras",
     "name": "keras",
     "description": "Deep Learning for humans",
-    "stars": 64461,
-    "forks": 19809,
+    "stars": 64464,
+    "forks": 19813,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -25372,41 +25457,41 @@
       "jax",
       "pytorch"
     ],
-    "last_updated": "2026-12-02T17:51:37+00:00",
+    "last_updated": "2026-12-03T21:45:01+00:00",
     "created_at": "2015-03-28T00:35:42+00:00",
     "html_url": "https://github.com/keras-team/keras",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "4c2a1da8547edf707fcd71bd641fbf5c3b7b2e15",
-        "message": "Reject classes when deserializing a function config (#24369)",
-        "author": "Ziyu Lin",
-        "date": "2026-12-02T18:21:04+00:00"
-      },
-      {
-        "sha": "388660baa97aabe0b03e223f7917d6c199a5dd0e",
-        "message": "Allow pluggable backends to run integration tests. (#24447)",
-        "author": "hertschuh",
-        "date": "2026-12-01T21:48:14+00:00"
-      },
-      {
-        "sha": "7ffe733e612ee729b0bfbc7175da30e00019e161",
-        "message": "Setup pluggable backend dependencies. (#24444)",
-        "author": "hertschuh",
-        "date": "2026-12-01T21:47:15+00:00"
-      },
-      {
-        "sha": "769752132143bc2601207b20941f1ac711bb9357",
-        "message": "Use conv in the backend-agnostic correlate (#24350)",
+        "sha": "97ac5be970d7d4c28e906decac3bd57d64ed63b2",
+        "message": "Use the backend-agnostic argpartition and histogram on TensorFlow (#24443)",
         "author": "Samaneh Saadat",
-        "date": "2026-11-26T05:31:43+00:00"
+        "date": "2026-12-03T00:22:20+00:00"
       },
       {
-        "sha": "579bad6a022a0faef964ad35fddb46a81476d555",
-        "message": "Disable `jit_compile` with multi-replica `tf.distribute` strategies (#24301)",
+        "sha": "447c5c3d277f6b62c9e42798fa59bc9860db4a67",
+        "message": "Upgrade Python version to 3.12 for TPU tests. (#24469)",
+        "author": "hertschuh",
+        "date": "2026-12-02T23:57:32+00:00"
+      },
+      {
+        "sha": "d2009c3a4517502273e4bbbcf0cb8175a77fdd1a",
+        "message": "Introduce `ElementwiseBinaryOperation` base class and refactor ops. (#24323)",
+        "author": "Hongyu, Chiu",
+        "date": "2026-12-02T21:23:14+00:00"
+      },
+      {
+        "sha": "6fda5eac6af4f59a8482c4f9fc917bf468761282",
+        "message": "Speed up backend-agnostic `angle` for real inputs (#24442)",
         "author": "Samaneh Saadat",
-        "date": "2026-11-26T00:47:17+00:00"
+        "date": "2026-12-02T20:18:33+00:00"
+      },
+      {
+        "sha": "5499aec34090446762ff4bd2d70836a5b3f1716a",
+        "message": "Use the backend-agnostic nanquantile, nanmedian and nanpercentile on TensorFlow (#24367)",
+        "author": "Samaneh Saadat",
+        "date": "2026-12-02T20:16:30+00:00"
       }
     ],
     "contributors": [
@@ -25422,7 +25507,7 @@
       },
       {
         "login": "hertschuh",
-        "contributions": 485,
+        "contributions": 486,
         "avatar_url": "https://avatars.githubusercontent.com/u/1091026?v=4"
       },
       {
@@ -25432,11 +25517,11 @@
       },
       {
         "login": "james77777778",
-        "contributions": 235,
+        "contributions": 236,
         "avatar_url": "https://avatars.githubusercontent.com/u/20734616?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:14:10.989072",
+    "fetched_at": "2026-12-03T22:52:44.328970",
     "history": [
       {
         "date": "2026-02-25",
@@ -26842,6 +26927,11 @@
         "date": "2026-12-02",
         "stars": 64462,
         "forks": 19808
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 64461,
+        "forks": 19809
       }
     ]
   },
@@ -26849,8 +26939,8 @@
     "full_name": "ray-project/ray",
     "name": "ray",
     "description": "Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads.",
-    "stars": 44433,
-    "forks": 8337,
+    "stars": 44444,
+    "forks": 8340,
     "language": "Python",
     "topics": [
       "ray",
@@ -26874,41 +26964,41 @@
       "llm",
       "llm-inference"
     ],
-    "last_updated": "2026-12-02T18:45:59+00:00",
+    "last_updated": "2026-12-03T20:56:33+00:00",
     "created_at": "2016-10-25T19:38:30+00:00",
     "html_url": "https://github.com/ray-project/ray",
     "license": "Apache License 2.0",
     "source": "watchlist",
     "recent_commits": [
       {
-        "sha": "c6eecd40f8133a0855f4aa6458cc176f07f41056",
-        "message": "[Train] Add Result.latest_metrics and Result.latest_checkpoint (#68561)",
+        "sha": "b7f7c5019ed87e364e1089c5a52737112dc37a70",
+        "message": "[core][gcs] Dedup keys in SendRedisCmdWithKeys so a repeated key can't stall the Redis store client (#68602)",
+        "author": "YangJie",
+        "date": "2026-12-03T20:51:16+00:00"
+      },
+      {
+        "sha": "227374914b6744d4eb1cef4fc38094b95c3e5548",
+        "message": "[Autoscaler][V2] Prioritize active label selectors before fallbacks in V2 autoscaler (#67455)",
+        "author": "Ryan O'Leary",
+        "date": "2026-12-03T20:50:46+00:00"
+      },
+      {
+        "sha": "a7e5dc29bd1dd9eda69c3dbdc2c12d1b7fa50c26",
+        "message": "[core] Count prestarts waiting on the runtime env agent in PrestartWorkers (#68675)",
+        "author": "Martin Lee",
+        "date": "2026-12-03T20:02:10+00:00"
+      },
+      {
+        "sha": "298336ab87099468501313d33bf133743edf1e29",
+        "message": "[Data] Request each Parquet read task's estimated decode peak as its logical memory [6/6] (#67841)",
+        "author": "AarryaSaraf",
+        "date": "2026-12-03T18:12:38+00:00"
+      },
+      {
+        "sha": "e67ac28843abfc891c4a6f4b3ebfbf90b2af4ac0",
+        "message": "[Data] Create the autoscaling coordinator actor class on first use (#68789)",
         "author": "Mark Towers",
-        "date": "2026-12-02T19:13:41+00:00"
-      },
-      {
-        "sha": "e76cda0b3417e80974dffe8d529458d0a2b17f2d",
-        "message": "[Core][Java] Avoid subprocess output pipe deadlocks (#67413)",
-        "author": "Junwang Zhao",
-        "date": "2026-12-02T18:22:27+00:00"
-      },
-      {
-        "sha": "b43cef7854c04807d110503e702765528e7cdd33",
-        "message": "[Train] Run Train doctests with Ray Train V2 (#68732)",
-        "author": "Mark Towers",
-        "date": "2026-12-02T14:22:34+00:00"
-      },
-      {
-        "sha": "ab84bfe3ef3f162a919bbff404491f794330833e",
-        "message": "[core] Add NVIDIA RTX PRO 4500 accelerator type (#68510)",
-        "author": "jpatra72",
-        "date": "2026-12-02T12:39:46+00:00"
-      },
-      {
-        "sha": "8a4e3f26144001559cbfa19f1b570c026a0d0f6d",
-        "message": "[Data] Disk shuffle map tasks append to one file per partition per node (#68613)",
-        "author": "You-Cheng Lin",
-        "date": "2026-12-02T08:09:44+00:00"
+        "date": "2026-12-03T17:36:52+00:00"
       }
     ],
     "contributors": [
@@ -26938,7 +27028,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/249517?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:14:15.051508",
+    "fetched_at": "2026-12-03T22:52:47.591489",
     "history": [
       {
         "date": "2026-02-25",
@@ -28344,6 +28434,11 @@
         "date": "2026-12-02",
         "stars": 44426,
         "forks": 8331
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 44433,
+        "forks": 8337
       }
     ]
   },
@@ -28351,7 +28446,7 @@
     "full_name": "predibase/lorax",
     "name": "lorax",
     "description": "Multi-LoRA inference server that scales to 1000s of fine-tuned LLMs",
-    "stars": 3831,
+    "stars": 3830,
     "forks": 331,
     "language": "Python",
     "topics": [
@@ -28367,7 +28462,7 @@
       "pytorch",
       "transformers"
     ],
-    "last_updated": "2026-12-01T18:50:22+00:00",
+    "last_updated": "2026-12-02T21:57:34+00:00",
     "created_at": "2023-10-20T18:19:49+00:00",
     "html_url": "https://github.com/predibase/lorax",
     "license": "Apache License 2.0",
@@ -28431,7 +28526,7 @@
         "avatar_url": "https://avatars.githubusercontent.com/u/204321?v=4"
       }
     ],
-    "fetched_at": "2026-12-02T19:14:19.518860",
+    "fetched_at": "2026-12-03T22:52:50.985931",
     "history": [
       {
         "date": "2026-02-25",
@@ -29836,6 +29931,11 @@
       {
         "date": "2026-12-02",
         "stars": 3830,
+        "forks": 331
+      },
+      {
+        "date": "2026-12-03",
+        "stars": 3831,
         "forks": 331
       }
     ]
